@@ -271,14 +271,6 @@ summary::after{content:"+";margin-left:auto;font-size:1.4rem;color:var(--wax);fo
 details[open ] summary::after{content:"–"}
 details .a{padding:0 18px 18px;color:var(--ink-2)}
 
-/* Domain help — plain comparison rows */
-.domain-rows{border-top:2px solid var(--ink)}
-.domain-row{display:grid;grid-template-columns:220px 130px 1fr;gap:20px;padding:22px 4px;border-bottom:1px solid var(--line);align-items:start}
-@media (max-width:760px){ .domain-row{grid-template-columns:1fr} .domain-row{gap:6px} }
-.domain-row h3{font-size:1.2rem}
-.domain-row .tag{font-family:var(--font-hand);font-size:1.25rem;color:var(--wax)}
-.domain-row p{color:var(--ink-2);font-size:.97rem}
-
 /* Footer */
 footer{border-top:2px solid var(--ink);background:var(--pine-deep);color:#D8DCC8;padding:48px 0 34px}
 @media (prefers-color-scheme: dark){ footer{background:#0A1F14} }
@@ -300,7 +292,7 @@ footer a:hover{color:#EFC65E;text-decoration:underline}
 </head>
 <body>
 
-<div class="strip"><strong>Launching Monday, December 7</strong> <span class="sep">·</span> Every letter is read by a real person <span class="sep">·</span> Every letter gets an answer</div>
+<div class="strip">Every letter is read by a real person <span class="sep">·</span> Every letter gets an answer</div>
 
 <header class="nav">
   <div class="wrap nav-in">
@@ -323,7 +315,7 @@ footer a:hover{color:#EFC65E;text-decoration:underline}
       <div>
         <span class="hero-date" id="heroDate">Praise the Lord — welcome in.</span>
         <h1>You are not forgotten. You can <span class="u">overcome<svg viewBox="0 0 120 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9 C 30 3, 60 11, 118 5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg></span>.</h1>
-        <p class="lede">2overcomelife is a letter-writing ministry for men and women in prison, and for the families who love them. We write back. We pray with you. And we walk with you toward a new life, one letter at a time. Our website launches Monday, December 7.</p>
+        <p class="lede">2Overcome Life is a letter-writing ministry for incarcerated men and women, and for the families who love them. We write back. We pray with you. And we walk with you toward a new life, one letter at a time.</p>
         <div class="hero-ctas">
           <a class="btn btn-pine" href="#write">Write to Us</a>
           <a class="btn btn-line" href="#about">About the Ministry</a>
@@ -361,7 +353,8 @@ footer a:hover{color:#EFC65E;text-decoration:underline}
       <div class="sec-head rv">
         <span class="no">First — who we are</span>
         <h2>A ministry built on letters, prayer, and second chances</h2>
-        <p>Many people in prison feel cut off from the world. A letter says the opposite: <strong>someone remembers you, someone is praying for you, and your story is not over.</strong> That is why 2overcomelife exists.</p>
+        <p>Many incarcerated people feel cut off from the world. A letter says the opposite…</p>
+        <p>This is why 2Overcome Life Ministry exists.</p>
       </div>
       <div class="about-grid">
         <figure class="about-photo rv" style="margin:0">
@@ -398,6 +391,8 @@ footer a:hover{color:#EFC65E;text-decoration:underline}
             <li>We believe that even though life can be unfair and full of difficulties, you can overcome them.</li>
             <li>We believe there's a winner inside each of us.</li>
             <li>We believe that you are worth the investment.</li>
+            <li>We believe no one is too far gone.</li>
+            <li>We believe every person carries worth, every story can turn, and prayer changes everything.</li>
           </ul>
           <p class="sign">— with love, Sharon</p>
         </div>
@@ -523,7 +518,7 @@ footer a:hover{color:#EFC65E;text-decoration:underline}
           <div class="side-card">
             <h3>Prefer to write by mail?</h3>
             <p style="color:var(--ink-2)">Paper mail is still welcome, and for many inside it is the best way. Write to:</p>
-            <div class="mail-box">2overcomelife Ministry<br />P.O. Box 762<br />Silver Spring, Maryland 20918</div>
+            <div class="mail-box">2 Overcome Life Ministry<br />P.O. Box 762<br />Silver Spring, Maryland 20918</div>
             <button class="btn btn-line btn-sm" id="copyAddress" type="button">Copy Address Block</button>
             <ol style="margin-top:16px">
               <li>Write your full name and inmate number clearly at the top of your letter.</li>
@@ -575,7 +570,7 @@ footer a:hover{color:#EFC65E;text-decoration:underline}
             <button type="button" data-amt="custom" aria-pressed="false">Other</button>
           </div>
           <div class="field" id="customWrap" style="display:none"><label for="customAmt">Your amount ($)</label><input type="text" inputmode="decimal" id="customAmt" placeholder="e.g. 35" /></div>
-          <div class="impact" id="impactBox"><strong>$25, given once</strong> — roughly covers postage and envelopes for a bundle of reply letters, so a week's writers all hear back.</div>
+          <div class="impact" id="impactBox"><strong>$25, given once</strong> – estimate for the postage and envelopes necessary for a collection of reply letters, ensuring that all writers from the week will receive a response.</div>
           <a class="btn btn-wax" href="#contact" style="width:100%;margin-top:18px">Contact Us to Give Today</a>
           <p class="hint" style="margin-top:10px">A word of honesty about taxes: 2Overcome Life is not a 501(c)(3) nonprofit at this time, so gifts are not tax deductible yet. Sharon is seeking a fiscal sponsor, and this page will be updated as soon as that changes. Never send cash by mail.</p>
         </div>
@@ -630,10 +625,10 @@ footer a:hover{color:#EFC65E;text-decoration:underline}
           <div class="side-card">
             <h3>Ministry details</h3>
             <ul style="list-style:none;padding:0">
-              <li><strong>Ministry:</strong> 2overcomelife — led by Sharon</li>
+              <li><strong>Ministry:</strong> 2Overcome Life - led by Sharon</li>
               <li><strong>Email:</strong> <a href="mailto:2overcomelife@gmail.com">2overcomelife@gmail.com</a></li>
               <li><strong>Mail:</strong> P.O. Box 762, Silver Spring, Maryland 20918</li>
-              <li><strong>Web address:</strong> 2overcomelife.org — to be registered with Porkbun (see below). Launching Monday, December 7.</li>
+              <li><strong>Web address:</strong> 2overcomelife.org</li>
             </ul>
           </div>
           <div class="rv rv-d1">
@@ -649,22 +644,6 @@ footer a:hover{color:#EFC65E;text-decoration:underline}
     </div>
   </section>
 
-  <!-- DOMAIN HELP -->
-  <section class="alt" aria-labelledby="domainTitle">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="no">A note for the ministry owner</span>
-        <h2 id="domainTitle">Getting your own web address</h2>
-        <p>You looked at the options and chose <strong>Porkbun</strong> for your domain — thank you. Here is the plain version: you buy the <strong>name</strong> (the domain) once a year, and the <strong>site</strong> lives wherever it is hosted. You do not have to use the same company for both. A <strong>.org</strong> address fits a ministry best.</p>
-      </div>
-      <div class="domain-rows">
-        <div class="domain-row rv"><h3>Porkbun</h3><span class="tag">Sharon's choice ✓</span><p>You chose <strong>Porkbun</strong> for your domain. Porkbun is known for honest, low renewal prices with no surprise add-ons at checkout. Register <strong>2overcomelife.org</strong> there, and whoever builds your site can connect it for you in minutes. You only need the domain name itself to start — basic web hosting is separate, and we will advise you on what you need before you pay for anything extra.</p></div>
-        <div class="domain-row rv"><h3>Wix</h3><span class="tag">easiest editing</span><p>If you want to update words and photos yourself with drag-and-drop, Wix is the friendliest option and looks professional. Its plans cost more than a simple host, so compare the yearly total, not just the first month.</p></div>
-        <div class="domain-row rv"><h3>GoDaddy</h3><span class="tag">you know it already</span><p>You have used GoDaddy before, so your account and support are familiar. Watch the checkout for extra add-ons you do not need, and check the renewal price, which is often higher than the first-year price.</p></div>
-      </div>
-      <div class="fill-note" style="margin-top:18px"><strong>Before you pay:</strong> on Porkbun, confirm the exact domain price and yearly renewal for 2overcomelife.org, keep the login details in your own name and email (2overcomelife@gmail.com), and turn on auto-renew so the name never lapses. This site is planned to launch on Monday, December 7 at your Porkbun domain once it is registered and connected.</div>
-    </div>
-  </section>
 </main>
 
 <footer>
@@ -672,7 +651,7 @@ footer a:hover{color:#EFC65E;text-decoration:underline}
     <div class="foot-grid">
       <div>
         <a class="wordmark" href="#home" style="font-size:1.3rem">2<em>overcome</em>life<small>Letter &amp; Prayer Ministry</small></a>
-        <p style="margin-top:14px;max-width:22rem">Bringing hope, prayer, and a faithful reply to people in prison and the families who love them — by mail and online.</p>
+        <p style="margin-top:14px;max-width:22rem">Bringing hope, prayer, and a faithful reply to incarcerated individuals, and the families…</p>
         <p class="foot-verse" style="margin-top:10px">“Remember those who are in prison, as if you were their fellow prisoner, and those who are mistreated, since you also are in the body [and subject to physical suffering].” — Hebrews 13:3, Amplified</p>
       </div>
       <div>
@@ -699,7 +678,6 @@ footer a:hover{color:#EFC65E;text-decoration:underline}
     </div>
     <div class="foot-bottom">
       <span>© 2overcomelife Ministry. All rights reserved.</span>
-      <span>Launching Monday, December 7</span>
       <span>Blessings — thank you for visiting.</span>
     </div>
     <p class="foot-credit">Website developed by <a href="https://labs.jobos.us" target="_blank" rel="noopener">JobOS Labs</a></p>
@@ -815,6 +793,7 @@ footer a:hover{color:#EFC65E;text-decoration:underline}
   var freq='once', amount=25;
   var impacts={10:'roughly covers a set of stamps and envelopes for reply letters',25:'roughly covers postage and envelopes for a bundle of reply letters, so a week\u2019s writers all hear back',50:'roughly covers printing verses and devotionals plus postage for a larger batch of letters',100:'roughly covers a month of postage, paper, and printing for steady correspondence',250:'roughly helps stock Bibles and study materials (where facilities allow them) alongside a month of letters'};
   function renderImpact(){
+    if (amount===25 && freq==='once'){ document.getElementById('impactBox').innerHTML='<strong>$25, given once</strong> – estimate for the postage and envelopes necessary for a collection of reply letters, ensuring that all writers from the week will receive a response.'; return; }
     var amtText = (amount==='custom') ? (document.getElementById('customAmt').value.trim() ? '$'+document.getElementById('customAmt').value.trim() : 'Your gift') : '$'+amount;
     var desc = impacts[amount] || 'every dollar goes to postage, paper, printing, and study materials for the correspondence ministry';
     document.getElementById('impactBox').innerHTML='<strong>'+amtText+', given '+(freq==='monthly'?'monthly':'once')+'</strong> — '+desc+'.';
